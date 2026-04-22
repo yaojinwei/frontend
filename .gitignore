@@ -1,0 +1,5 @@
+node_modules
+dist
+.hbuilderx
+config/local.ts
+src/config/local.ts

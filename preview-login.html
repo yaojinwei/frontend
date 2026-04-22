@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>登录页预览</title>
+  <style>
+    body {
+      margin: 0;
+      background: #f5f7fa;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #1f2937;
+    }
+    .content {
+      min-height: 100vh;
+      padding: 0 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      max-width: 420px;
+      margin: 0 auto;
+      box-sizing: border-box;
+    }
+    .logo-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    .logo-wrap {
+      width: 88px;
+      height: 88px;
+      border-radius: 22px;
+      background: #1677ff;
+      color: #fff;
+      font-size: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 5px 12px rgba(22, 119, 255, 0.28);
+    }
+    .title {
+      margin-top: 10px;
+      font-size: 28px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .subtitle {
+      margin-top: 4px;
+      color: #6b7280;
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    .card {
+      width: 100%;
+      background: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+      box-sizing: border-box;
+    }
+    .input {
+      height: 44px;
+      border: 1px solid #eee;
+      background: #f9fafb;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      padding: 0 12px;
+      font-size: 14px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .btn {
+      margin-top: 6px;
+      height: 44px;
+      background: #1677ff;
+      color: #fff;
+      border-radius: 8px;
+      border: none;
+      width: 100%;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .hint-title {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+    .hint {
+      margin-top: 6px;
+      color: #374151;
+      font-size: 12px;
+    }
+    .hint-key {
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <div class="logo-section">
+      <div class="logo-wrap">⚡</div>
+      <div class="title">智慧用电监控</div>
+      <div class="subtitle">Smart Power Monitoring</div>
+    </div>
+
+    <div class="card">
+      <input class="input" placeholder="用户名" />
+      <input class="input" placeholder="密码" type="password" />
+      <button class="btn">登 录</button>
+      <div class="hint-title">演示账号</div>
+      <div class="hint"><span class="hint-key">管理员：</span>tenant@thingsboard.org / tenant</div>
+    </div>
+  </div>
+</body>
+</html>
